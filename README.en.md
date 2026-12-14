@@ -121,8 +121,7 @@ Support Buddy is a commercial product. **Authorized licensing is required prior 
 - 🤝 **Custom & Partnership Licensing**: Tailored curriculum modules, white-label deployment, and enterprise integration
 
 **Contact the Author**:
-- 📧 Business Email: *(To be added)*
-- 💬 WeChat: *(To be added)*
+- 💬 WeChat: **`BI1XMI`** *(please include "Support Buddy License" in your friend request)*
 - 🐙 GitHub: [@zishigao-tech](https://github.com/zishigao-tech) (or open an inquiry in [Issues](https://github.com/zishigao-tech/support-buddy-home/issues))
 
 ---

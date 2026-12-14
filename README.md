@@ -129,8 +129,7 @@ Support Buddy 为商业软件产品，**任何个人、家庭、特教机构或�
 - 🤝 **渠道与定制合作**：课程体系定制、品牌白标合作或行业生态对接
 
 **联系作者申请授权**：
-- 📧 商务邮箱：`待补充`
-- 💬 微信联系：`待补充`
+- 💬 微信联系：**`BI1XMI`**（添加时请备注「Support Buddy 授权」或「机构合作」）
 - 🐙 GitHub：[@zishigao-tech](https://github.com/zishigao-tech)（亦可直接在 [Issues](https://github.com/zishigao-tech/support-buddy-home/issues) 留言咨询）
 
 ---
