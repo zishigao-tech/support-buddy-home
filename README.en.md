@@ -20,7 +20,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-24C8DB" alt="Cross Platform" />
   <img src="https://img.shields.io/badge/Storage-Local--First%20SQLite-0F766E" alt="Local-First SQLite" />
-  <img src="https://img.shields.io/badge/Curriculum-48%20Targets%20%C2%B7%20300%20DTT%20Trials-F97316" alt="48 Targets 300 DTT Trials" />
+  <img src="https://img.shields.io/badge/Curriculum-51%20Targets%20%C2%B7%20324%20DTT%20Trials%20%C2%B7%2018%20Chains-F97316" alt="51 Targets 324 DTT Trials 18 Chains" />
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-DC2626" alt="All Rights Reserved" />
 </p>
 
@@ -51,8 +51,8 @@ Parents raising children with autism spectrum disorder (ASD) or speech/developme
 
 | Everyday Challenge | How Support Buddy Helps |
 | :--- | :--- |
-| Clinical jargon at home | **48 structured targets + 300 DTT trials + 18 daily-living task chains**, paired with a **Plain-Language Parent Card** layer |
-| Hard to spot root blockers | **30-target Prerequisite DAG** automatically backtracks along unmastered hard prerequisites when a child gets stuck |
+| Clinical jargon at home | **51 structured targets · 324 DTT trials · 18 daily-living task chains**, paired with a **Plain-Language Parent Card** layer |
+| Hard to spot root blockers | **33-target Prerequisite DAG & VB-MAPP closed loop** automatically backtracks along unmastered hard prerequisites when a child gets stuck, and fast-forwards along VB-MAPP compound edges to unlock downstream targets on mastery |
 | Clinic–home sync friction | Exchange per-child **`.supportbuddy` incremental sync packs** for conflict-free merging & cross-subject mastery verification |
 | Time-consuming reporting | **One-handed tablet/mobile quick logging** + one-click **post-session delivery cards** & **30/90-day progress summaries** |
 | Privacy & offline needs | **Local-First architecture** — core training, logging, and reporting run **100% offline** on your own device |
@@ -72,17 +72,19 @@ Parents raising children with autism spectrum disorder (ASD) or speech/developme
 | Module | Methodology | Built-In Curriculum | Skill Progression |
 | :--- | :--- | :--- | :--- |
 | 💬 **Language Expression** | VB-MAPP × DTT | **15 targets · 180 trials** | **Foundations (B1–B5)**: Vocalization, joint attention, pointing/gestures, name response, requesting (mand)<br />**Core (G1–G5)**: Labeling (tact), phrase building, 2-step listener instructions, Q&A (intraverbal), pragmatic functions<br />**Advanced (K1–K5)**: Coherent narration, polite refusal/retrieval, asking for help, relaying messages, phone communication |
-| 🧩 **Cognition & Reasoning** | DTT | **15 targets · 120 trials** | **C1–C15**: Identical/non-identical matching, sorting/categorization, colors, shapes, functions, prepositions, quantity, size comparison, sequencing, same/different, cause & exclusion, motor imitation, emotions, daily time order |
+| 🧩 **Cognition & Reasoning** | DTT | **18 targets · 144 trials** | **C1–C18**: Identical/non-identical matching, sorting/categorization, colors, shapes, functions, prepositions, quantity, size comparison, sequencing, same/different, cause & exclusion, motor imitation, emotions, daily time order, opposites & state discrimination, error-spotting (find the odd one out), event-outcome prediction |
 | 🧸 **Daily Living & Problem Solving** | Task Analysis (Chaining) | **18 step-by-step chains** | **Self-Care (A1–A12)**: Cup drinking, self-feeding, dressing cooperation, toileting signals, handwashing, tidying toys, shoes, wiping table, toothbrushing, packing schoolbag, shopping with money, showering<br />**Problem Solving (P1–P6)**: Reaching out for help, stopping on "no", saying "help me", handling taken items, getting separated, first step in emergencies |
 
 - **Trial-Level Setting Tags (`desk` / `floor` / `home` / `outdoor`)**: Filter trials by the real physical setting where you're practicing right now.
 - **Dynamic Material Slots & Smart Rotation**: Pick available household props once before a session to auto-fill prompts; automatically prioritizes least-recently-practiced items, with per-trial skip, extra practice, and **custom tasks**.
+- **Single-Chain Progression State Machine & Mastery Gates (VB-MAPP closed loop)**: Language + cognition targets advance one trial at a time along `Tier 1 → 2 → 3`; **node-level gates** (independent ≥80% and ≥3 trials) unlock the next trial, **stage-level gates** (2 consecutive sessions ≥80%) unlock the next tier; non-independent responses trigger **spaced retest after 1 turn** (max 2 per trial) with a new generalization variant, and repeated stalls trigger **two-level backtracking** (drop one tier first, then follow the 33-target DAG to the hard prerequisite). Mastery fast-forwards along VB-MAPP compound edges to unlock downstream targets (K4/K5/C17 capstone → LRU maintenance).
+- **Pure-Image Cognition Mode (anti-position-guessing + variants + distractor gradients + error-spotting + sequence slots)**: C1–C5, C9, C10, C11, C16, C17, C18 support pure-image boards; re-testing swaps in a new generalization variant to prevent rote single-image memorization, `Tier 1/2/3` controls distractor count and similarity via **high-contrast → cross-category → same-class neighbors** gradients (with a guaranteed `fallbackPool`); `C16` opposite-pair contrast, `C17` error-spotting (tap the odd-one-out hotspot), `C18` event-outcome prediction (top context card + result options), `C10` sequencing (3 tap-to-fill slots).
 - **Backward / Forward / Total-Task Chaining**: Track prompt levels (`independent / verbal / model / physical`) step by step.
 - **Plain-Language Parent Guide**: Translates technical terms into clear parent-friendly wording with *"How to start · Wait 3 seconds · What to avoid · Fallback tips"*.
 
 ### 2. Prerequisite Backtracking, Therapist–Parent Sync & Reporting
 
-- 🧠 **Prerequisite Dependency Graph (DAG)**: Maps hard and soft prerequisites across all 30 language and cognition targets to surface foundational gaps automatically.
+- 🧠 **Prerequisite Dependency Graph (DAG)**: Maps hard and soft prerequisites across all 33 language and cognition targets to surface foundational gaps automatically.
 - 🤝 **`.supportbuddy` Incremental Sync Packs**: Share single-child session history between therapists and parents and merge without conflicts to verify cross-subject stability.
 - 📱 **Post-Session Delivery Cards & 30/90-Day Reports**: Generate clean, shareable visual summary cards with teacher signature, score trend dots, and home carryover tips — plus 30-day, 90-day, and all-time milestone reports.
 - ⚡ **One-Handed Quick Log & Multi-Child Profiles**: Designed for busy therapists managing multiple learners on tablets or phones, writing into the exact same local ledger.
