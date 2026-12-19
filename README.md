@@ -34,8 +34,9 @@
   </a>
 </p>
 
-> [!CAUTION]
-> **版权与使用授权声明**：**Support Buddy 为专有商业软件，保留所有权利（All Rights Reserved）**。本仓库为官方产品展示与文档主页（不含核心源码）。无论个人家庭、特教机构还是商业合作，**未经作者书面授权，禁止任何形式的使用、复制、修改、分发或商用**。详见 [授权与商务合作](#-透明授权隐私承诺与商务合作) 与 [LICENSE](./LICENSE)。
+> [!TIP]
+> **💡 使用说明**
+> 本产品为本地优先的专业干预带练与记录软件，面向个人家庭与特教机构提供授权使用。支持先申请内测体验，确认贴合日常流程后再办理正式授权。
 
 ---
 
@@ -127,6 +128,18 @@ Support Buddy 并非简单的儿童娱乐游戏，而是一套**源自一线特�
 - 🔐 **密钥保险箱（Vault）**：AI 服务的 API Key 经本地加密存储，前端不落明文；支持 1 个千问 Token Plan Key 一键配齐对话、视觉、语音与生图/视频（也兼容其他 OpenAI 协议服务）。
 - ⏳ **护眼时长与家长锁**：支持 15–60 分钟每日护眼时长管控（超时自动进入休息层）、4 位家长 PIN 锁（默认乘法算术拦截）以及年龄分层儿童安全守则。
 
+### 5. 产品实景与交付样张
+
+以下为 Support Buddy 的核心界面与课后交付样张（真实脱敏截图逐步补充中）：
+
+| 家长「去术语人话卡」 | 单手快记与回合带练台 |
+| :---: | :---: |
+| ![去术语人话卡](docs/assets/parent-plain-card.png) | ![单手快记台](docs/assets/dtt-quick-record.png) |
+| **微信课后交付长图** | **30 天成长月报 / 能力趋势** |
+| ![微信课后交付长图](docs/assets/wechat-delivery-card.png) | ![30 天成长月报](docs/assets/monthly-report.png) |
+
+> **📌 待补充**：以上四张实景截图尚未上传，`docs/assets/` 下目前仅有品牌横幅图。图片就位后请以同名文件（`parent-plain-card.png`、`dtt-quick-record.png`、`wechat-delivery-card.png`、`monthly-report.png`）放入 `docs/assets/` 即可自动展示，无需改动本页。
+
 ---
 
 ## 💻 支持平台与技术亮点
@@ -159,6 +172,12 @@ Support Buddy 是一款**纯软件效率与干预带练工具**。我们坚持�
 
 * 💬 **微信联系**：`BI1XMI`（添加时请备注「Support Buddy 内测」或「机构合作」）
 * 🐙 **GitHub**：[@zishigao-tech](https://github.com/zishigao-tech)（也可直接在 Issues 留言咨询）
+
+<p align="center">
+  <img src="docs/assets/wechat-qr.png" alt="Support Buddy 微信二维码" width="180" />
+</p>
+
+> **📌 待补充**：微信二维码图片尚未上传，请将二维码图片命名为 `wechat-qr.png` 放入 `docs/assets/` 目录即可自动展示。
 
 ---
 

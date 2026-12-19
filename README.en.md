@@ -12,9 +12,10 @@
 <p align="center">
   <a href="./README.md"><strong>简体中文</strong></a> ·
   <a href="#-why-support-buddy">Overview</a> ·
+  <a href="#-evidence-based-methodology--clinical-workflow">Methodology</a> ·
   <a href="#-core-intervention--collaboration-features">Core Features</a> ·
   <a href="#-supported-platforms--highlights">Platforms</a> ·
-  <a href="#-licensing--commercial-inquiries">Licensing</a>
+  <a href="#-transparent-licensing-privacy-commitment--cooperation">Licensing</a>
 </p>
 
 <p align="center">
@@ -25,7 +26,7 @@
 </p>
 
 <p align="center">
-  <a href="#-licensing--commercial-inquiries">
+  <a href="#-transparent-licensing-privacy-commitment--cooperation">
     <img src="https://img.shields.io/badge/%F0%9F%94%91%20Request%20Authorization-Commercial%20License-F97316?style=for-the-badge" alt="Request Authorization" />
   </a>
   <a href="https://github.com/zishigao-tech/support-buddy-home/issues">
@@ -33,8 +34,9 @@
   </a>
 </p>
 
-> [!CAUTION]
-> **Proprietary License Notice (All Rights Reserved)**: Support Buddy is a commercial software product. This repository serves as the official public product showcase and documentation hub (no source code is hosted here). **Prior written authorization from the author is required for any use, copying, modification, redistribution, or commercial/institutional deployment.** See [Licensing & Commercial Inquiries](#-licensing--commercial-inquiries) and [LICENSE](./LICENSE).
+> [!TIP]
+> **💡 Usage Note**
+> Support Buddy is a local-first professional intervention practice & record-keeping software, licensed for individual families and special-education institutions. You're welcome to apply for a beta trial first and confirm it fits your daily workflow before purchasing a formal license.
 
 ---
 
@@ -59,6 +61,22 @@ Parents raising children with autism spectrum disorder (ASD) or speech/developme
 
 > [!NOTE]
 > **Clinical Disclaimer**: Support Buddy is a home-practice and session-logging aid inspired by VB-MAPP, DTT, Task Analysis (chaining), and PCI principles. It does **not** replace medical diagnosis, clinical assessment, or licensed professional therapy. **AI only assists with drafting and playful generalization — all objective scoring and mastery decisions remain strictly human-led.**
+
+---
+
+## 🔬 Evidence-Based Methodology & Clinical Workflow
+
+Support Buddy is not a simple children's entertainment game, but a **structured training sequence and standardized clinical workflow that engineers evidence-based intervention methods from real front-line special-education practice into actionable software**. We break mature intervention principles down into executable mechanisms, helping parents and teachers reduce trial-and-error in daily coaching:
+
+| Evidence-Based Practice | How Support Buddy Implements It | Real Problem It Solves |
+| :--- | :--- | :--- |
+| **VB-MAPP Milestones Assessment** | Built-in **33-target Prerequisite DAG** with forward mastery progression | Wrong answers auto-backtrack along hard prerequisites to show exactly which step to reinforce first — no blind over-leveling |
+| **DTT (Discrete Trial Training)** | Node/stage dual mastery gates (≥80%) + spaced retest & variant-image swap | Prevents rote memorization of a single card; ensures skills are truly mastered and generalized across settings |
+| **Task Analysis (Chaining)** | **18 daily-living task chains** supporting backward / forward / total-task chaining | Letting the child complete the last step first builds a sense of achievement and markedly reduces frustration |
+| **PCI Home-Interaction Principles** | **6-category** interactive game pause mechanisms + one-tap logging of spontaneous cross-module expression | Bridges the "last mile" from tabletop drills to spontaneous everyday communication |
+
+> **🔒 Zero-Cloud Privacy Commitment (Local-First)**
+> We understand that growth data for children with special needs is highly sensitive. Support Buddy defaults to a **local SQLite offline-first architecture**: your child's training records, ability curves, voice notes, and artwork stay **100% on your own device**, with **no forced upload to any third-party cloud server**, no ads, and no third-party data tracking.
 
 ---
 
@@ -102,6 +120,18 @@ Parents raising children with autism spectrum disorder (ASD) or speech/developme
 - 🔐 **Encrypted API Key Vault**: Keys are stored in a local encrypted vault and never persisted as plaintext in the UI.
 - ⏳ **Screen-Time & Parent Lock**: Configurable 15–60 minute daily eye-care limits, 4-digit parent PIN lock, and age-tiered safety prompts.
 
+### 5. Product Screenshots & Delivery Samples
+
+Core interface and post-session delivery samples (real, de-identified screenshots to be added progressively):
+
+| Parent "Plain-Language Card" | One-Handed Quick Log & Trial Coach |
+| :---: | :---: |
+| ![Plain-Language Card](docs/assets/parent-plain-card.png) | ![Quick Log](docs/assets/dtt-quick-record.png) |
+| **WeChat Post-Session Delivery Card** | **30-Day Progress Report / Trend** |
+| ![WeChat Delivery Card](docs/assets/wechat-delivery-card.png) | ![Monthly Report](docs/assets/monthly-report.png) |
+
+> **📌 To be added**: These four screenshots are not yet uploaded — `docs/assets/` currently only contains the banner image. Once ready, drop the same-named files (`parent-plain-card.png`, `dtt-quick-record.png`, `wechat-delivery-card.png`, `monthly-report.png`) into `docs/assets/` and they will render automatically without editing this page.
+
 ---
 
 ## 💻 Supported Platforms & Highlights
@@ -114,17 +144,32 @@ Parents raising children with autism spectrum disorder (ASD) or speech/developme
 
 ---
 
-## 🔑 Licensing & Commercial Inquiries
+## 🔑 Transparent Licensing, Privacy Commitment & Cooperation
 
-Support Buddy is a commercial product. **Authorized licensing is required prior to use.** Available licensing options include:
+Support Buddy is a **pure software efficiency and intervention-practice tool**. We uphold transparent, restrained business principles:
 
-- 👨‍👩‍👧 **Family / Individual License**: Official builds and authorized home usage
-- 🏫 **Clinic / Special-Education Center License**: Multi-therapist & multi-learner tablet deployment, branded delivery cards, and optional private sync server
-- 🤝 **Custom & Partnership Licensing**: Tailored curriculum modules, white-label deployment, and enterprise integration
+* **No upselling of pricey human-led classes**: We only build a good professional practice & record-keeping tool — no hidden charges, no pop-up ads.
+* **Try first, decide later**: Parents and front-line special-education teachers are welcome to apply for a beta trial and confirm it fits the child's or the institution's daily workflow before purchasing a formal license.
+* **Your data belongs to you**: All local data and `.supportbuddy` incremental sync packs remain fully under your own control.
 
-**Contact the Author**:
-- 💬 WeChat: **`BI1XMI`** *(please include "Support Buddy License" in your friend request)*
-- 🐙 GitHub: [@zishigao-tech](https://github.com/zishigao-tech) (or open an inquiry in [Issues](https://github.com/zishigao-tech/support-buddy-home/issues))
+### Licensing & Cooperation Models
+
+| License Type | For Whom | Key Benefits |
+| :--- | :--- | :--- |
+| **👨‍👩‍👧 Individual / Family License** | Families of children with ASD / speech-language delays | Official cross-platform installers (Android tablet / Win / Mac / Linux), full structured practice modules, parent "Plain-Language Card", and monthly/quarterly report export |
+| **🏫 Special-Ed / Rehab Institution License** | Special-ed studios, rehab centers, inclusive-education teams | Multi-teacher / multi-student tablet deployment, institution-branded post-session delivery cards, `.supportbuddy` home-school data loop, and optional on-premise sync service |
+| **🤝 Channel & Custom Partnership** | Industry ecosystem partners, research/education institutions | Customized training sequence integration, white-label branding, or dedicated joint feature development |
+
+**Apply for a beta trial or a formal license:**
+
+* 💬 **WeChat**: `BI1XMI` (please note "Support Buddy Beta" or "Institution Partnership" when adding)
+* 🐙 **GitHub**: [@zishigao-tech](https://github.com/zishigao-tech) (you may also leave a message in Issues)
+
+<p align="center">
+  <img src="docs/assets/wechat-qr.png" alt="Support Buddy WeChat QR Code" width="180" />
+</p>
+
+> **📌 To be added**: The WeChat QR code image is not yet uploaded — place it as `wechat-qr.png` under `docs/assets/` and it will render automatically.
 
 ---
 
