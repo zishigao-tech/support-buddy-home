@@ -118,6 +118,8 @@ Support Buddy is not a simple children's entertainment game, but a **structured 
 
 - 💾 **Local SQLite Storage**: All progress logs, profiles, and creations stay on your device by default (with optional private clinic sync backend deployment).
 - 🔐 **Encrypted API Key Vault**: Keys are stored in a local encrypted vault and never persisted as plaintext in the UI.
+
+> **💡 Zero-Setup Note:** The three core structured training modules, one-handed quick logging, and WeChat post-session delivery cards run **100% offline and free — no API key required**. An API key is only needed when you enable the AI voice companions or storybook generation, and you can follow the in-app guidance to enter your own key (one-on-one configuration assistance is provided after authorization).
 - ⏳ **Screen-Time & Parent Lock**: Configurable 15–60 minute daily eye-care limits, 4-digit parent PIN lock, and age-tiered safety prompts.
 
 ### 5. Product Screenshots & Delivery Samples
@@ -140,6 +142,8 @@ Core interface and post-session delivery samples (real, de-identified screenshot
 - 🐧 **Linux** (Ubuntu / Debian)
 - ⚡ Built with **Tauri v2 + Rust + React 19 + SQLite** — lightweight native performance with 100% local-first privacy.
 
+> **📱 Platform Note:** We currently prioritize Android tablets and Windows / macOS / Linux desktops; iPad / iOS is not yet supported (iPad support is on the roadmap).
+
 ---
 
 ## 🔑 Transparent Licensing, Privacy Commitment & Cooperation
@@ -157,6 +161,8 @@ Support Buddy is a **pure software efficiency and intervention-practice tool**. 
 | **👨‍👩‍👧 Individual / Family License** | Families of children with ASD / speech-language delays | Official cross-platform installers (Android tablet / Win / Mac / Linux), full structured practice modules, parent "Plain-Language Card", and monthly/quarterly report export |
 | **🏫 Special-Ed / Rehab Institution License** | Special-ed studios, rehab centers, inclusive-education teams | Multi-teacher / multi-student tablet deployment, institution-branded post-session delivery cards, `.supportbuddy` home-school data loop, and optional on-premise sync service |
 | **🤝 Channel & Custom Partnership** | Industry ecosystem partners, research/education institutions | Customized training sequence integration, white-label branding, or dedicated joint feature development |
+
+> **💰 Pricing Note:** Beta access is free to apply for. The formal Individual/Family edition uses a lightweight one-time purchase or subscription (overall no more than the cost of 1–2 offline one-on-one therapy sessions), and the Institutional edition is tiered by the number of deployed devices — no hidden charges or course bundling.
 
 **Apply for a beta trial or a formal license:**
 
