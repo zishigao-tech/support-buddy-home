@@ -122,15 +122,13 @@ Support Buddy is not a simple children's entertainment game, but a **structured 
 
 ### 5. Product Screenshots & Delivery Samples
 
-Core interface and post-session delivery samples (real, de-identified screenshots to be added progressively):
+Core interface and post-session delivery samples (real, de-identified screenshots):
 
 | Parent "Plain-Language Card" | One-Handed Quick Log & Trial Coach |
 | :---: | :---: |
 | ![Plain-Language Card](docs/assets/parent-plain-card.png) | ![Quick Log](docs/assets/dtt-quick-record.png) |
 | **WeChat Post-Session Delivery Card** | **30-Day Progress Report / Trend** |
 | ![WeChat Delivery Card](docs/assets/wechat-delivery-card.png) | ![Monthly Report](docs/assets/monthly-report.png) |
-
-> **📌 To be added**: These four screenshots are not yet uploaded — `docs/assets/` currently only contains the banner image. Once ready, drop the same-named files (`parent-plain-card.png`, `dtt-quick-record.png`, `wechat-delivery-card.png`, `monthly-report.png`) into `docs/assets/` and they will render automatically without editing this page.
 
 ---
 
@@ -168,8 +166,6 @@ Support Buddy is a **pure software efficiency and intervention-practice tool**. 
 <p align="center">
   <img src="docs/assets/wechat-qr.png" alt="Support Buddy WeChat QR Code" width="180" />
 </p>
-
-> **📌 To be added**: The WeChat QR code image is not yet uploaded — place it as `wechat-qr.png` under `docs/assets/` and it will render automatically.
 
 ---
 

@@ -130,15 +130,13 @@ Support Buddy 并非简单的儿童娱乐游戏，而是一套**源自一线特�
 
 ### 5. 产品实景与交付样张
 
-以下为 Support Buddy 的核心界面与课后交付样张（真实脱敏截图逐步补充中）：
+以下为 Support Buddy 的核心界面与课后交付样张（真实脱敏截图）：
 
 | 家长「去术语人话卡」 | 单手快记与回合带练台 |
 | :---: | :---: |
 | ![去术语人话卡](docs/assets/parent-plain-card.png) | ![单手快记台](docs/assets/dtt-quick-record.png) |
 | **微信课后交付长图** | **30 天成长月报 / 能力趋势** |
 | ![微信课后交付长图](docs/assets/wechat-delivery-card.png) | ![30 天成长月报](docs/assets/monthly-report.png) |
-
-> **📌 待补充**：以上四张实景截图尚未上传，`docs/assets/` 下目前仅有品牌横幅图。图片就位后请以同名文件（`parent-plain-card.png`、`dtt-quick-record.png`、`wechat-delivery-card.png`、`monthly-report.png`）放入 `docs/assets/` 即可自动展示，无需改动本页。
 
 ---
 
@@ -176,8 +174,6 @@ Support Buddy 是一款**纯软件效率与干预带练工具**。我们坚持�
 <p align="center">
   <img src="docs/assets/wechat-qr.png" alt="Support Buddy 微信二维码" width="180" />
 </p>
-
-> **📌 待补充**：微信二维码图片尚未上传，请将二维码图片命名为 `wechat-qr.png` 放入 `docs/assets/` 目录即可自动展示。
 
 ---
 
