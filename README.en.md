@@ -2,14 +2,15 @@
   <img src="docs/assets/support-buddy-banner.jpg" alt="Support Buddy — Local-First Intervention & AI Companion App for Kids" width="100%" />
 </p>
 
-<h1 align="center">Support Buddy</h1>
+<h1 align="center">Support Buddy (惜星成长伙伴)</h1>
 
 <p align="center">
   <strong>Local-First, Privacy-First Intervention &amp; AI Companion Product for Families and Clinics Supporting Children with ASD &amp; Developmental Delays</strong><br />
-  <sub>Inspired by VB-MAPP · DTT · Task Analysis · PCI · Offline-Capable · Native Tauri v2 Architecture · Authorization Required</sub>
+  <sub>Inspired by VB-MAPP · DTT · Task Analysis · PCI / JASPER · Offline-Capable · Native Tauri v2 Architecture · Authorization Required</sub>
 </p>
 
 <p align="center">
+  <a href="https://xixingjiaoyu.cn"><strong>Official Website</strong></a> ·
   <a href="./README.md"><strong>简体中文</strong></a> ·
   <a href="#-why-support-buddy">Overview</a> ·
   <a href="#-evidence-based-methodology--clinical-workflow">Methodology</a> ·
@@ -26,6 +27,9 @@
 </p>
 
 <p align="center">
+  <a href="https://xixingjiaoyu.cn">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Official%20Website-xixingjiaoyu.cn-0F766E?style=for-the-badge" alt="Official Website xixingjiaoyu.cn" />
+  </a>
   <a href="#-transparent-licensing-privacy-commitment--cooperation">
     <img src="https://img.shields.io/badge/%F0%9F%94%91%20Request%20Authorization-Commercial%20License-F97316?style=for-the-badge" alt="Request Authorization" />
   </a>
@@ -73,7 +77,7 @@ Support Buddy is not a simple children's entertainment game, but a **structured 
 | **VB-MAPP Milestones Assessment** | Built-in **33-target Prerequisite DAG** with forward mastery progression | Wrong answers auto-backtrack along hard prerequisites to show exactly which step to reinforce first — no blind over-leveling |
 | **DTT (Discrete Trial Training)** | Node/stage dual mastery gates (≥80%) + spaced retest & variant-image swap | Prevents rote memorization of a single card; ensures skills are truly mastered and generalized across settings |
 | **Task Analysis (Chaining)** | **18 daily-living task chains** supporting backward / forward / total-task chaining | Letting the child complete the last step first builds a sense of achievement and markedly reduces frustration |
-| **PCI Home-Interaction Principles** | **6-category** interactive game pause mechanisms + one-tap logging of spontaneous cross-module expression | Bridges the "last mile" from tabletop drills to spontaneous everyday communication |
+| **PCI / JASPER Natural Generalization** | **Play Interaction House (6 scenes) + 4 JASPER developmental AI partners**, dynamically injecting targets via a 3-layer memory bridge and writing breakthroughs back to mastery state | Bridges the "last mile" from tabletop drills to spontaneous everyday communication in a closed *Acquire → Generalize → Stabilize* loop |
 
 > **🔒 Zero-Cloud Privacy Commitment (Local-First)**
 > We understand that growth data for children with special needs is highly sensitive. Support Buddy defaults to a **local SQLite offline-first architecture**: your child's training records, ability curves, voice notes, and artwork stay **100% on your own device**, with **no forced upload to any third-party cloud server**, no ads, and no third-party data tracking.
@@ -95,7 +99,7 @@ Support Buddy is not a simple children's entertainment game, but a **structured 
 
 - **Trial-Level Setting Tags (`desk` / `floor` / `home` / `outdoor`)**: Filter trials by the real physical setting where you're practicing right now.
 - **Dynamic Material Slots & Smart Rotation**: Pick available household props once before a session to auto-fill prompts; automatically prioritizes least-recently-practiced items, with per-trial skip, extra practice, and **custom tasks**.
-- **Single-Chain Progression State Machine & Mastery Gates (VB-MAPP closed loop)**: Language + cognition targets advance one trial at a time along `Tier 1 → 2 → 3`; **node-level gates** (independent ≥80% and ≥3 trials) unlock the next trial, **stage-level gates** (2 consecutive sessions ≥80%) unlock the next tier; non-independent responses trigger **spaced retest after 1 turn** (max 2 per trial) with a new generalization variant, and repeated stalls trigger **two-level backtracking** (drop one tier first, then follow the 33-target DAG to the hard prerequisite). Mastery fast-forwards along VB-MAPP compound edges to unlock downstream targets (K4/K5/C17 capstone → LRU maintenance).
+- **Single-Chain Progression State Machine & Mastery Gates (VB-MAPP closed loop)**: Language + cognition targets advance one trial at a time along `Tier 1 → 2 → 3`; **node-level gates** (independent ≥80% and ≥3 trials) unlock the next trial, **stage-level gates** (2 consecutive sessions ≥80%) unlock the next tier; **probe/practice rounds are strictly isolated from formal mastery gates** with in-page parent/therapist role switching; non-independent responses trigger **spaced retest after 1 turn** (max 2 per trial) with a new generalization variant, and repeated stalls trigger **two-level backtracking** (drop one tier first, then follow the 33-target DAG to the hard prerequisite). Mastery fast-forwards along VB-MAPP compound edges to unlock downstream targets (K4/K5/C17 capstone → LRU maintenance).
 - **Pure-Image Cognition Mode (anti-position-guessing + variants + distractor gradients + error-spotting + sequence slots)**: C1–C5, C9, C10, C11, C16, C17, C18 support pure-image boards; re-testing swaps in a new generalization variant to prevent rote single-image memorization, `Tier 1/2/3` controls distractor count and similarity via **high-contrast → cross-category → same-class neighbors** gradients (with a guaranteed `fallbackPool`); `C16` opposite-pair contrast, `C17` error-spotting (tap the odd-one-out hotspot), `C18` event-outcome prediction (top context card + result options), `C10` sequencing (3 tap-to-fill slots).
 - **Backward / Forward / Total-Task Chaining**: Track prompt levels (`independent / verbal / model / physical`) step by step.
 - **Plain-Language Parent Guide**: Translates technical terms into clear parent-friendly wording with *"How to start · Wait 3 seconds · What to avoid · Fallback tips"*.
@@ -103,16 +107,19 @@ Support Buddy is not a simple children's entertainment game, but a **structured 
 ### 2. Prerequisite Backtracking, Therapist–Parent Sync & Reporting
 
 - 🧠 **Prerequisite Dependency Graph (DAG)**: Maps hard and soft prerequisites across all 33 language and cognition targets to surface foundational gaps automatically.
-- 🤝 **`.supportbuddy` Incremental Sync Packs**: Share single-child session history between therapists and parents and merge without conflicts to verify cross-subject stability.
-- 📱 **Post-Session Delivery Cards & 30/90-Day Reports**: Generate clean, shareable visual summary cards with teacher signature, score trend dots, and home carryover tips — plus 30-day, 90-day, and all-time milestone reports.
-- ⚡ **One-Handed Quick Log & Multi-Child Profiles**: Designed for busy therapists managing multiple learners on tablets or phones, writing into the exact same local ledger.
+- 🤝 **8-Digit Invite Cloud Sync & Offline `.supportbuddy` Sync Packs**: Bind a child across therapist and parent devices via an 8-digit invite code for automatic conflict-free cloud sync, or exchange offline `.supportbuddy` incremental packs to verify cross-subject stability.
+- 📱 **Post-Session Delivery Cards, Weekly PDF & 30/90-Day Reports**: Generate concise/detailed shareable post-session cards with teacher signature, auto-detected highlights, reinforcer saturation alerts, and home carryover tasks — plus **weekly long-image/printable PDF reports**, domain radar charts, and 30/90-day milestone summaries.
+- ⚡ **One-Handed Quick Log & Multi-Child Profiles**: Designed for busy therapists managing multiple learners on tablets or phones, with quick-entry mood capsules, reinforcer picks, ABC notes, and voice memos writing into the exact same local ledger.
 - 🎯 **Interest & Blocker-Aware Adaptive Drafting**: Optionally drafts personalized DTT trial cards or generalization storybook prompts tailored to the child's motivators and recent blockers (with deterministic local offline fallbacks).
 
-### 3. PCI Play Stage & Optional AI Generalization Companion
+### 3. Play Interaction House (Natural Generalization Stage) & Optional AI Companion
 
-- 🎈 **6-Category PCI Interactive Play Stage**: Sensory play (bubble pause for eye contact, peek-a-boo), pretend play (doctor, supermarket, kitchen), daily-life scenarios, cooperative games, rhythm music duets, and shared reading.
-- 🧸 **4 Distinct AI Companions**: Voice conversation (1-on-1 realtime or group), multimodal image Q&A (discuss photos or drawings), **Magic Drawing Studio** (speech/doodle to art & animation), **Storybook Studio** (4-page character-consistent bilingual audio storybooks with cinema playback, **printable A4 PDF**, and video export), and cooperative mini-games (including a 9-level local SVG puzzle).
-- ✨ **Cross-Module Learning Moments**: Capture spontaneous breakthroughs from chat, storybooks, drawing, or games in one tap and fold them directly into monthly/quarterly reports.
+Blending **PCI** and **JASPER** (Joint Attention, Symbolic Play, Engagement, and Regulation) natural developmental behavioral intervention (NDBI) principles, a **3-layer learning memory bridge** injects newly mastered DTT targets into joyful play routines and writes spontaneous breakthroughs back into the mastery state machine (*Acquire → Generalize → Stabilize*):
+
+- 🎈 **Play Interaction House (6 Natural Generalization Scenes)**: Sensory play (bubble pause & peek-a-boo), pretend play, daily-life scenarios, turn-taking cooperation, **Music Duet Room**, and **Shared Reading Corner** (with 3-level speech-clarity guidance, slow beat-by-beat singing, and auto-paced read-aloud).
+- 🧸 **4 JASPER Developmental AI Play Partners**: Matched to play stages — **Sensory Partner (Bubble Sprite)**, **Turn-Taking Partner (Block Buddy)**, **Daily-Life Partner (Hungry Bear)**, and **Pretend Partner (Shape-Shifting Magician)** — supporting 1-on-1 realtime voice, group play, and multimodal image Q&A. Built-in response guards strictly **forbid quiz-style interrogation** (blocking "what is this / say after me"), apply **follow-in +1 expansion** and playful micro-obstacles, and surface minimal **parent coaching cues** to keep real-world triadic interaction at the center.
+- 🎨 **Magic Drawing Studio & Storybook Studio**: Speech/doodle to art & animation, 4-page character-consistent bilingual audio storybooks with cinema playback, **printable A4 PDF**, and video export.
+- ✨ **5 Local Mini-Games & Cross-Module Learning Moments**: Built-in **Animal Guess, Spot the Difference, Match-3, 9-Theme Local SVG Puzzle, and Gomoku** (up to 49 levels each); capture spontaneous breakthroughs in one tap to write back to generalization state and fold directly into weekly/monthly/quarterly reports.
 
 ### 4. Local-First Privacy & Child Safety
 
@@ -166,6 +173,7 @@ Support Buddy is a **pure software efficiency and intervention-practice tool**. 
 
 **Apply for a beta trial or a formal license:**
 
+* 🌐 **Official Website**: [xixingjiaoyu.cn](https://xixingjiaoyu.cn) (惜星成长伙伴 · Support Buddy)
 * 💬 **WeChat**: `BI1XMI` (please note "Support Buddy Beta" or "Institution Partnership" when adding)
 * 🐙 **GitHub**: [@zishigao-tech](https://github.com/zishigao-tech) (you may also leave a message in Issues)
 
